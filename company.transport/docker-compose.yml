@@ -1,0 +1,9 @@
+version: '3.8'
+services:
+  oracledb:
+    image: gvenzl/oracle-free:latest
+    container_name: oracle_db
+    environment:
+      - ORACLE_PASSWORD=PasswordAdmin1234
+    ports:
+      - "1522:1521"

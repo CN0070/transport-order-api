@@ -1,0 +1,21 @@
+spring:
+  datasource:
+    url: jdbc:oracle:thin:@localhost:1522/FREEPDB1
+    username: system
+    password: PasswordAdmin1234
+    driver-class-name: oracle.jdbc.OracleDriver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.OracleDialect
+    show-sql: true
+server:
+  port: 8081
+app:
+  jwt:
+    secret: "tu_clave_secreta_super_larga_para_que_no_de_error_de_seguridad_12345"
+    expiration: 3600000
+
+    debug: true
